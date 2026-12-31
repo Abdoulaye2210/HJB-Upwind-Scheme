@@ -47,9 +47,9 @@ For a linear drift $b(x)=\alpha x$ and quadratic costs, $V(t,x)=\tfrac12P(t)x^2+
 | 401 | 6.16e-03 | 1.00 | 6.36e-03 | 1.00 |
 | 801 | 3.08e-03 | 1.00 | | |
 
-![Order of convergence, and optimal paths in the double well](figure.png)
+<p align="center"><img src="figure.png" width="720" alt="Order of convergence, and optimal paths in the double well"></p>
 
-Left: the errors of the table on logarithmic scales, with a triangle of slope 1. Right: a second example, the double well $b(x)=x-x^3$ with final cost $x^2$ and $T=2$. Without control the paths go to $-1$ and $1$. The optimal paths leave these two points and come closer to $0$.
+(a) The errors of the table on logarithmic scales, with the fitted line and a triangle of slope 1. (b) A second example, the double well $b(x)=x-x^3$ with final cost $x^2$ and $T=2$. Without control the paths go to $-1$ and $1$. The optimal paths leave these two points and come closer to $0$.
 
 ## Files
 
@@ -57,6 +57,7 @@ Left: the errors of the table on logarithmic scales, with a triangle of slope 1.
 |:---|:---|
 | `hjb_upwind.py` | the scheme, the exact solution, the test and the double well |
 | `figure.py` | draws `figure.png` |
+| `plotstyle.py` | the look of the figure |
 | `upwind finite difference scheme.ipynb` | first version of the scheme in matrix form |
 
 ## How to run
