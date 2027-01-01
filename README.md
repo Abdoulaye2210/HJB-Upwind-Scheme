@@ -79,6 +79,10 @@ To solve another problem, give the functions `b`, `q` and `g` to `solve` in `hjb
 
 [Double-Well-Optimal-Control](https://github.com/Abdoulaye2210/Double-Well-Optimal-Control): the passage from one well to the other, solved also with Pontryagin's principle.
 
+## License
+
+© 2026 Abdoulaye Thiam. The programs, the data, the tables and the figures of this repository are under the [Creative Commons Attribution 4.0 International license](https://creativecommons.org/licenses/by/4.0/) (CC BY 4.0), see the file `LICENSE`. Everybody may use, change and share them, on the condition that the author is named.
+
 ## Author
 
 Abdoulaye Thiam, Department of Mathematics, Allen University, Columbia, South Carolina, USA. [ORCID 0009-0009-0731-0718](https://orcid.org/0009-0009-0731-0718)
